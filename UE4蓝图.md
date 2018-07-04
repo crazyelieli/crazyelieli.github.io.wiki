@@ -6,6 +6,7 @@
 |FPS|Frame Per Second帧每秒|
 |Delta Seconds|执行一帧所花费的时间|
 |Get World Delta Seconds|获取世界的Delta Seconds|
+|Lerp|差值变化：当连接的Alpha从初态变化到终态时，Lerp的A值变化到B值。|
 ### 事件
 |事件|说明|
 |--|--|
