@@ -14,3 +14,12 @@ Trigger要想和其他Actor发生Hit，需要设置为Block All。
 若想触发Actor的OnActorHit事件，需要勾选上Actor的Simulation Generates Hit Event。
 ### Simulate Physics
 给一个Actor设置Simulate Physics，即给该Actor加上物理效果。
+### Event Tick的Delta Seconds
+相同时间内，不同设备Event Tick事件的执行次数不一样，此时可以利用Event Tick的Delta Seconds解决这个问题。
+### 绘制线条Draw Debug Line
+原理：通过 向量V(A) + 向量V(B) * 长度Length
+Start Point(Vector): 向量V(A)
+End Point(Vector)：向量V(B) * 长度Length
+### Break Hit Result的Impact Point和Impact Normal
+Impact Point：碰撞点
+Impact Point和Impact Normal结合可以确定碰撞产生效果的方向：Impact Point(V(A)) + Impact Normal(V(B)) * Length
