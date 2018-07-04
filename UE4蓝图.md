@@ -5,6 +5,7 @@
 |Print String节点|Print String是一个函数，表示输出字符串。|
 |FPS|Frame Per Second帧每秒|
 |Delta Seconds|执行一帧所花费的时间|
+|Get World Delta Seconds|获取世界的Delta Seconds|
 ### 事件
 |事件|说明|
 |--|--|
