@@ -8,3 +8,9 @@
 * <strong>改变光源方向</strong>：通过旋转光源改变。
 * <strong>光线需要构造（build）</strong>：构造光线才能去除preview字样，将光线信息保存起来，可以达到优化游戏的效果。一旦光线信息改变，例如改变光照方向，那么就需要重新build光线。
 * <strong>将点光源设置为Static</strong>：不会影响角色影子，点光源一般用来修饰背景。
+### Trigger
+Trigger要想和其他Actor发生Hit，需要设置为Block All。
+### Simulation Generates Hit Event
+若想触发Actor的OnActorHit事件，需要勾选上Actor的Simulation Generates Hit Event。
+### Simulate Physics
+给一个Actor设置Simulate Physics，即给该Actor加上物理效果。
