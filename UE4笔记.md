@@ -26,4 +26,6 @@ Trigger要想和其他Actor发生Hit，需要设置为Block All。
 ### 挖去某个空间
 将Geometry的Brush Settings中的Brush Type设置为<strong>Subtractive</strong>，此时将会挖去该Geometry占有的空间。
 ### 给Static Mesh添加碰撞
-点击上面菜单中的Add Simplified Collision 
+点击上面菜单Collision中的Add Simplified Collision
+### 锁住Static Mesh的X、Y、Z轴，不让其移动
+勾选Static Mesh的Physics组件中的Constraint的lock position
