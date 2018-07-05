@@ -29,3 +29,7 @@ Trigger要想和其他Actor发生Hit，需要设置为Block All。
 点击上面菜单Collision中的Add Simplified Collision
 ### 锁住Static Mesh的X、Y、Z轴，不让其移动
 勾选Static Mesh的Physics组件中的Constraint的lock position
+### LineTraceByChannel和Impact Normal
+* LineTraceByChannel：沿着开始位置和结束位置之间的方向发射射线，返回碰撞结果。
+* Impact Normal：碰撞反弹方向的单位向量。
+> 通过LineTraceByChannel和Impact Normal可以确定Actor垂直于地面的方向。再结合<strong>Add Impulse</strong>可以给Actor一个垂直于地面的推力。
