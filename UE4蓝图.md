@@ -7,6 +7,7 @@
 |Delta Seconds|执行一帧所花费的时间|
 |Get World Delta Seconds|获取世界的Delta Seconds|
 |Lerp|差值变化：当连接的Alpha从初态变化到终态时，Lerp的A值变化到B值。|
+|Add Impulse|给一个Actor添加一个推动力，一般需要勾选上Vel Change,表示推动后的速度不受本身重量影响。|
 ### 事件
 |事件|说明|
 |--|--|
