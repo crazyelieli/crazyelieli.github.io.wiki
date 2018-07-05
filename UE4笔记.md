@@ -33,3 +33,5 @@ Trigger要想和其他Actor发生Hit，需要设置为Block All。
 * LineTraceByChannel：沿着开始位置和结束位置之间的方向发射射线，返回碰撞结果。
 * Impact Normal：碰撞反弹方向的单位向量。
 > 通过LineTraceByChannel和Impact Normal可以确定Actor垂直于地面的方向。再结合<strong>Add Impulse</strong>可以给Actor一个垂直于地面的推力。
+### Static Mesh自动生成碰撞体
+Show Collision -> Auto Convex Collision -> Apply
