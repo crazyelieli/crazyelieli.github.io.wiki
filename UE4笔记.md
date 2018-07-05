@@ -35,3 +35,9 @@ Trigger要想和其他Actor发生Hit，需要设置为Block All。
 > 通过LineTraceByChannel和Impact Normal可以确定Actor垂直于地面的方向。再结合<strong>Add Impulse</strong>可以给Actor一个垂直于地面的推力。
 ### Static Mesh自动生成碰撞体
 Show Collision -> Auto Convex Collision -> Apply
+### Get Unit Direction Vector
+从起始Vector到结束Vector，生成单位向量，表明方向。
+### Cast To XXX
+限制为XXX类型，如Actor。
+### Set Physics Linear Velocity
+设置一个线性、直线的速度。
