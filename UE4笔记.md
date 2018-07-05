@@ -23,3 +23,7 @@ Trigger要想和其他Actor发生Hit，需要设置为Block All。
 ### Break Hit Result的Impact Point和Impact Normal
 * Impact Point：碰撞点
 * Impact Point和Impact Normal结合可以确定碰撞产生效果的方向(如角色喷血的方向)：Impact Point(V(A)) + Impact Normal(V(B)) * Length
+### 挖去某个空间
+将Geometry的Brush Settings中的Brush Type设置为<strong>Subtractive</strong>，此时将会挖去该Geometry占有的空间。
+### 给Static Mesh添加碰撞
+点击上面菜单中的Add Simplified Collision 
