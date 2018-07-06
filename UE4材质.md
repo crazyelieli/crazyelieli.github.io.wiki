@@ -11,3 +11,5 @@
 |Base Color|基础颜色，可以用VectorParameter表示|
 |Metallic|金属程度，用常量表示，范围0-1|
 |Roughness|粗糙程度，用常量表示，范围0-1|
+### 添加纹理和改变颜色
+<strong>Texture Sample</strong>添加一个纹理样本（图片）。若图片支持Alpha通道，改变图片的颜色可以通过<strong>Lerp</strong>，若Alpha为0（黑色），则执行Lerp的A，若为1（白色），则执行B。颜色可以通过<storng>VectorParameter</strong>来设置。
