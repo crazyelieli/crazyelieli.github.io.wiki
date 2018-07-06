@@ -13,7 +13,7 @@ Trigger要想和其他Actor发生Hit，需要设置为Block All。
 ### Simulation Generates Hit Event
 若想触发Actor的OnActorHit事件，需要勾选上Actor的Simulation Generates Hit Event。
 ### Simulate Physics和Enable Gravity
-给一个Actor设置Simulate Physics，即给该Actor加上物理效果。如果想要将位于半空中的Actor再游戏开始时受重力影响掉落，则还需要勾选该Actor的Enable Gravity开启重力。
+给一个Actor设置Simulate Physics，即给该Actor加上物理效果。如果想要将位于半空中的Actor在游戏开始时受重力影响掉落，则还需要勾选该Actor的Enable Gravity开启重力。
 ### Event Tick的Delta Seconds
 相同时间内，不同设备Event Tick事件的执行次数不一样，此时可以利用Event Tick的Delta Seconds解决这个问题。
 ### 绘制线条Draw Debug Line
@@ -41,3 +41,5 @@ Show Collision -> Auto Convex Collision -> Apply
 限制为XXX类型，如Actor。
 ### Set Physics Linear Velocity
 设置一个线性、直线的速度。
+### Static Mesh的碰撞体
+Static Mesh的碰撞体只要在Static Mesh设置block all的时候才有效果，能阻挡其他actor。设置成Overlap的时候会穿过。
