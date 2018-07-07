@@ -45,3 +45,36 @@ Show Collision -> Auto Convex Collision -> Apply
 Static Mesh的碰撞体只要在Static Mesh设置block all的时候才有效果，能阻挡其他actor。设置成Overlap的时候会穿过。
 ### 把资源从一个工程复制到另一个工程，并且会复制这个资源依赖的其他文件。
 资源右键 -> Asset Actions -> Migate -> 其他工程的content文件夹下
+### 控制角色（视角）
+Pawn -> auto prossess player -> player 0
+### Get Control Rotation
+获得人物的朝向
+### Get Forward Vector和Get Right Vector
+Get Forward Vector：将rotator转化为Vector。
+Get Right Vector：将rotator向右旋转90度，再转化为Vector。
+### FPS控制人物前后左右行走和转向
+![](http://m.qpic.cn/psb?/V14U4tam3uhDAZ/0YrWJK026qIog2elkEAFp5R2nwyaWlNKe*wxfzlhxy8!/b/dGYBAAAAAAAA&bo=fQIFAgAAAAADB1o!&rf=viewer_4)
+
+<strong>1、左右转向</strong>
+* 添加输入事件：Edit -> Project Settings -> input -> Axis Mappings -> Mouse X
+* 蓝图中事件执行：添加事件InputAxis Turn，事件执行函数是Add controller Yaw Input。
+![](http://m.qpic.cn/psb?/V14U4tam3uhDAZ/lHrek0mAx5bH*kUV.n9IZQTB02ng0YsVaQRdE*ZYUnU!/b/dDABAAAAAAAA&bo=8wG2AAAAAAADB2Y!&rf=viewer_4)
+
+<strong>2、上下转向</strong>
+* 添加输入事件：Edit -> Project Settings -> input -> Axis Mappings -> Mouse Y -> Scale设-1
+* 蓝图中事件执行：添加事件InputAxis LookUp，事件执行函数是Add controller Pitch Input。
+![](http://m.qpic.cn/psb?/V14U4tam3uhDAZ/G0.RhqQOJWIYbamlCETyqH5xmR0PTmeEA1gmS3lk4PM!/b/dDABAAAAAAAA&bo=IQK5AAAAAAADB7g!&rf=viewer_4)
+* 勾选蓝图类中角色的pawn组件中的use controller rotation pitch。让角色跟着控制一起旋转角度。
+* 蓝图类中添加camera组件。加在角色后面。
+
+<strong>3、前后行走</strong>
+* 添加输入往前行走事件：Edit -> Project Settings -> input -> Axis Mappings -> W
+* 添加输入往后行走事件：Edit -> Project Settings -> input -> Axis Mappings -> S -> Scale设-1
+* 蓝图中事件执行：添加事件InputAxis MoveForward，事件执行函数是Add Movement Input。由Get Control Rotation获得人物的朝向，再由Get ForWard Vector将rotator转化为Vector。
+![](http://m.qpic.cn/psb?/V14U4tam3uhDAZ/RNPE.K9OSaI.mtD8zX2l4USvtkI7X5GNjQnNcKejejg!/b/dDEBAAAAAAAA&bo=OgMbAQAAAAADBwE!&rf=viewer_4)
+
+<strong>4、左右行走</strong>
+* 添加输入往左行走事件：Edit -> Project Settings -> input -> Axis Mappings -> A -> Scale设-1
+* 添加输入往右行走事件：Edit -> Project Settings -> input -> Axis Mappings -> D 
+* 蓝图中事件执行：添加事件InputAxis MoveRight，事件执行函数是Add Movement Input。由Get Control Rotation获得人物的朝向，再由Get Right Vector将rotator往右旋转90度，再转化为Vector。
+![](http://m.qpic.cn/psb?/V14U4tam3uhDAZ/0jOeJDyg.UHod.7i1KuAsS5m384kf1kFjFJg.Mo3AvY!/b/dDIBAAAAAAAA&bo=EAMCAQAAAAADBzI!&rf=viewer_4)
