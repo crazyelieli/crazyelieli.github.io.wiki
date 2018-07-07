@@ -43,3 +43,5 @@ Show Collision -> Auto Convex Collision -> Apply
 设置一个线性、直线的速度。
 ### Static Mesh的碰撞体
 Static Mesh的碰撞体只要在Static Mesh设置block all的时候才有效果，能阻挡其他actor。设置成Overlap的时候会穿过。
+### 把资源从一个工程复制到另一个工程，并且会复制这个资源依赖的其他文件。
+资源右键 -> Asset Actions -> Migate -> 其他工程的content文件夹下
