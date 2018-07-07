@@ -78,3 +78,12 @@ Get Right Vector：将rotator向右旋转90度，再转化为Vector。
 * 添加输入往右行走事件：Edit -> Project Settings -> input -> Axis Mappings -> D 
 * 蓝图中事件执行：添加事件InputAxis MoveRight，事件执行函数是Add Movement Input。由Get Control Rotation获得人物的朝向，再由Get Right Vector将rotator往右旋转90度，再转化为Vector。
 ![](http://m.qpic.cn/psb?/V14U4tam3uhDAZ/0jOeJDyg.UHod.7i1KuAsS5m384kf1kFjFJg.Mo3AvY!/b/dDIBAAAAAAAA&bo=EAMCAQAAAAADBzI!&rf=viewer_4)
+### 混合动画
+<strong>1、混合动画</strong><br>
+新建Blend Space 1D，混合动画，设置参数。<br>
+<strong>2、使用动画</strong><br>
+将混合后的动画用于Animation BluePrint，获取参数。可能用到的节点有：
+* Event BluePrint Update Animation：每帧动画执行时触发的事件。
+* Try Get Pawn Owner：得到动画执行者。
+* Get Velocity：获取速度。
+* VectorLength：将Vector转化为Float。
