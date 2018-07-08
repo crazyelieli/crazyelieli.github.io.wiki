@@ -78,7 +78,7 @@ Get Right Vector：将rotator向右旋转90度，再转化为Vector。
 * 添加输入往右行走事件：Edit -> Project Settings -> input -> Axis Mappings -> D 
 * 蓝图中事件执行：添加事件InputAxis MoveRight，事件执行函数是Add Movement Input。由Get Control Rotation获得人物的朝向，再由Get Right Vector将rotator往右旋转90度，再转化为Vector。
 ![](http://m.qpic.cn/psb?/V14U4tam3uhDAZ/0jOeJDyg.UHod.7i1KuAsS5m384kf1kFjFJg.Mo3AvY!/b/dDIBAAAAAAAA&bo=EAMCAQAAAAADBzI!&rf=viewer_4)
-### 混合动画
+### 混合空间
 <strong>1、混合动画</strong><br>
 新建Blend Space 1D，混合动画，设置参数。<br>
 <strong>2、使用动画</strong><br>
@@ -87,3 +87,11 @@ Get Right Vector：将rotator向右旋转90度，再转化为Vector。
 * Try Get Pawn Owner：得到动画执行者。
 * Get Velocity：获取速度。
 * VectorLength：将Vector转化为Float。
+### 蒙太奇播放动画
+蒙太奇：它可以创造各种动画效果，包括动画的智能循环和基于逻辑的动画切换等等。可以用蓝图节点来控制播放。
+* 创建Animation Montage，设置动画，并确定哪一组。
+* 在Animation BluePrint里面，添加插槽Slot（如Slot 'DeafultSlot'）
+* 在蓝图类中调用Play Anim Montage和Stop Anim Montage来播放和停止动画。
+### 枪火特效
+* 蓝图类中添加一个组件，放在枪口前面，用来表示特效的位置。
+* Event Graph中添加节点Spawn Emitter Attached。连接刚才添加的组件。
