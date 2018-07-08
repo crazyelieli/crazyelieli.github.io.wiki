@@ -96,3 +96,5 @@ Get Right Vector：将rotator向右旋转90度，再转化为Vector。
 * 蓝图类中添加一个组件，放在枪口前面，用来表示特效的位置。
 * Event Graph中添加节点Spawn Emitter Attached，该节点的返回值是该特效组件。连接刚才添加的组件。
 * 松开左键时关闭特效：在Spawn Emitter Attached节点的return value导线出来，选择Promote to Varrable,存在一个变量里，然后在左键松开节点那里添加DestroyComponent。
+### 机器人自动寻路
+1、添加Nav Mesh Bounds Volume来覆盖场景，表示机器人寻路的范围。选中该Volume，再按P可以显示该范围。
