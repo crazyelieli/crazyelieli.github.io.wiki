@@ -145,6 +145,7 @@ Get Right Vector：将rotator向右旋转90度，再转化为Vector。
 * 函数可以通过pure来设置是否纯函数。
 ### GameMode
 GameMode包括游戏的一些基本规则。例如玩家数量，这些数据生命周期比玩家角色长，所以统一存放在GameMode中。
+* 设置好GameMode需要编译
 * 将关卡与GameMode关联起来，Window -> World Setting -> Game Mode Override
 * 设置默认角色 default pawn class
 * 设置多个出生点：Basic -> player start
