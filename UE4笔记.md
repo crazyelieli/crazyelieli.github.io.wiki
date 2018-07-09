@@ -109,3 +109,5 @@ Get Right Vector：将rotator向右旋转90度，再转化为Vector。
 
 4、持续追踪
 * AI Move节点不能连回自己，通过连接一个Delay节点，延迟1S，再连回AI MoveTo本身。
+### 机器人行走动画
+* 通过Blend Space 1D
