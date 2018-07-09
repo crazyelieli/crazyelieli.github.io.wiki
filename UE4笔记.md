@@ -138,3 +138,13 @@ Get Right Vector：将rotator向右旋转90度，再转化为Vector。
 2、定义机器人受伤的函数。
 * 定义一个变量表示机器人的血量
 * 每次执行函数将该变量减去传递进来的参数。
+* 判定该血量是否小于等于0，如果是
+### 纯函数和非纯函数
+* 纯函数：不需要执行线也能执行，它的执行顺序不影响程序结果，所以也就是它不能修改数据。
+* 非纯函数：需要执行线调用才能执行。
+* 函数可以通过pure来设置是否纯函数。
+### GameMode
+GameMode包括游戏的一些基本规则。例如玩家数量，这些数据生命周期比玩家角色长，所以统一存放在GameMode中。
+* 将关卡与GameMode关联起来，Window -> World Setting -> Game Mode Override
+* 设置默认角色 default pawn class
+* 设置多个出生点：Basic -> player start
