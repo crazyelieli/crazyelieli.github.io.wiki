@@ -102,6 +102,10 @@ Get Right Vector：将rotator向右旋转90度，再转化为Vector。
 * Event BeginPlay -> AI MoveTo 
 * Pawn -> Get Controller Pawn 得到AI控制器控制的Pawn
 * Target Actor -> Get Palyer Character 得到玩家控制的角色
+* Acceptance Radius 离角色的最小距离
 
 3、将Character蓝图类和AI蓝图类关联起来
 * 点击Self，Pawn组件里AI Controller Class选择AI蓝图类。
+
+4、持续追踪
+* AI Move节点不能连回自己，通过连接一个Delay节点，延迟1S，再连回AI MoveTo本身。
