@@ -111,3 +111,11 @@ Get Right Vector：将rotator向右旋转90度，再转化为Vector。
 * AI Move节点不能连回自己，通过连接一个Delay节点，延迟1S，再连回AI MoveTo本身。
 ### 机器人行走动画
 * 通过Blend Space 1D
+### 射击
+1、定义一个射击一次的函数ShootOnce，再通过Set Timer by Function Name设置每隔0.2S重新调用一次ShootOnce。
+
+2、ShootOnce里面用LineTraceByChannel节点实现射击的效果。
+* 起始点：Camera的坐标。GetWorldLocation(组件的坐标获得)
+* 终点：Get Control Rotation和Get Forward Vector获得单位向量。单位向量乘上长度再加上起始坐标得到起始点坐标。
+
+3、左键松开时用调用Clear Timer by Function Name清除定时器。
