@@ -97,4 +97,10 @@ Get Right Vector：将rotator向右旋转90度，再转化为Vector。
 * Event Graph中添加节点Spawn Emitter Attached，该节点的返回值是该特效组件。连接刚才添加的组件。
 * 松开左键时关闭特效：在Spawn Emitter Attached节点的return value导线出来，选择Promote to Varrable,存在一个变量里，然后在左键松开节点那里添加DestroyComponent。
 ### 机器人自动寻路
-1、添加Nav Mesh Bounds Volume来覆盖场景，表示机器人寻路的范围。选中该Volume，再按P可以显示该范围。
+1、添加Nav Mesh Bounds Volume来覆盖场景，表示机器人寻路的范围。选中该Volume，再按P可以显示该范围。<br>
+2、新建一个蓝图类，父类是AIController。（因为一些功能只能在AIController里面执行，例如AI MoveTo）
+* Event BeginPlay -> AI MoveTo 
+* Pawn -> Get Controller Pawn 得到AI控制器控制的Pawn
+* Target Actor -> Get Palyer Character 得到玩家控制的角色
+3、将Character蓝图类和AI蓝图类关联起来
+* 点击Self，Pawn组件里AI Controller Class选择AI蓝图类。
