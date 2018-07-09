@@ -38,7 +38,7 @@ Show Collision -> Auto Convex Collision -> Apply
 ### Get Unit Direction Vector
 从起始Vector到结束Vector，生成单位向量，表明方向。
 ### Cast To XXX
-限制为XXX类型，如Actor。
+可以用来判断为XXX类型，如Actor。
 ### Set Physics Linear Velocity
 设置一个线性、直线的速度。
 ### Static Mesh的碰撞体
@@ -119,3 +119,22 @@ Get Right Vector：将rotator向右旋转90度，再转化为Vector。
 * 终点：Get Control Rotation和Get Forward Vector获得单位向量。单位向量乘上长度再加上起始坐标得到起始点坐标。
 
 3、左键松开时用调用Clear Timer by Function Name清除定时器。
+### 射中机器人
+在机器人蓝图类的构造脚本中设置Set Collision Response to Channel节点，channel为visibility,new response为block。
+### UE4中的类
+1、Actor、Pawn、Character
+* Actor是可以放置在关卡中的类
+* Pawn是可以被控制的Actor
+* Character是可以行走的Pawn
+
+2、Controller系列
+* Controller是没有物理表现的Actor，可以控制一个Pawn。
+* PlayerController用于控制玩家角色（Character）。
+* AIController用于控制非玩家角色（NPC:Non-Palyer-Character）
+### 让机器人受伤死亡
+1、判断是否射中物体，然后判断该物体是否机器人，如果是则执行机器人受伤的函数，并传递受伤值给该函数。
+* 用Cast To判断是否机器人
+
+2、定义机器人受伤的函数。
+* 定义一个变量表示机器人的血量
+* 每次执行函数将该变量减去传递进来的参数。
