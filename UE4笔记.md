@@ -102,5 +102,6 @@ Get Right Vector：将rotator向右旋转90度，再转化为Vector。
 * Event BeginPlay -> AI MoveTo 
 * Pawn -> Get Controller Pawn 得到AI控制器控制的Pawn
 * Target Actor -> Get Palyer Character 得到玩家控制的角色
+
 3、将Character蓝图类和AI蓝图类关联起来
 * 点击Self，Pawn组件里AI Controller Class选择AI蓝图类。
