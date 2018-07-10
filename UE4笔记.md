@@ -149,3 +149,6 @@ GameMode包括游戏的一些基本规则。例如玩家数量，这些数据生
 * 将关卡与GameMode关联起来，Window -> World Setting -> Game Mode Override
 * 设置默认角色 default pawn class
 * 设置多个出生点：Basic -> player start
+### 添加准心
+* 新建widget BluePrint，添加图片，将锚点调至最中间。图片坐标设为0，对齐分别设为0.5.
+* 在game mode中Event Begin Play事件连接create widget创建准心，再add to  viewport添加到视口上。
