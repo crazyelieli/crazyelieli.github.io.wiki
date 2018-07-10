@@ -154,3 +154,5 @@ GameMode包括游戏的一些基本规则。例如玩家数量，这些数据生
 * 在game mode中Event Begin Play事件连接create widget创建准心，再add to  viewport添加到视口上。
 ### 其他类中获取Player蓝图类中的变量和函数
 get player pawn -> cast to xxx -> 变量或函数
+### Get All Actors of Class
+获取场景中类的所有对象
