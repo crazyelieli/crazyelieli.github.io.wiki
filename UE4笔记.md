@@ -156,3 +156,6 @@ GameMode包括游戏的一些基本规则。例如玩家数量，这些数据生
 get player pawn -> cast to xxx -> 变量或函数
 ### Get All Actors of Class
 获取场景中类的所有对象
+### 获取鼠标
+* get character controller
+* set: show mouse cursor
